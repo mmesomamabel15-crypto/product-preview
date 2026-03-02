@@ -1,0 +1,136 @@
+* {
+    Margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+:root {
+--Green-500: hsl(158, 36%, 37%);
+--Green-700: hsl(158, 42%, 18%);
+
+--Black: hsl(212, 21%, 14%);
+--Grey: hsl(228, 12%, 48%);
+--Cream: hsl(30, 38%, 92%);
+--White: hsl(0, 0%, 100%);
+}
+
+body {
+   background-color: var(--Cream);
+}
+
+#preview {
+    display: flex;
+    flex-direction: row;
+    align-items: start;
+    margin: 100px auto;
+    /* border: 2px solid red; */
+    width: 40%;
+    border-radius: 5%;
+    
+}
+
+.image img {
+    width: 100%;
+    border-radius: 5%;
+    border-bottom-right-radius: 0%;
+    border-top-right-radius: 0%;
+}
+
+.perfume {
+    width: 100%;
+    
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 23px;
+    background-color: var(--White);
+     /* color: var(--Grey); */
+     padding-left: 30px;
+     padding-right: 35px;
+}
+
+.perfume h5 {
+    padding-top: 30px;
+}
+
+.perfume h2 {
+    font-size: 30px;
+}
+
+.perfume p {
+    font-style: italic;
+    color: var(--Grey);
+}
+
+.number{
+    /* border: 2px solid black; */
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+    color: var(--Green-500);
+    
+}
+.number h6 {
+    font-size: 15px;
+    text-decoration: line-through;
+    
+}
+
+.images {
+    /* border: 2px solid yellow; */
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+    height: 50px;
+    background-color: var(--Green-700);
+    border: none;
+    cursor: pointer;
+    padding: 20px 60px;
+    color: var(--White);
+     border-radius: 20px;
+     margin-bottom: 30px;
+}
+
+.images img {
+    width: 15px;
+    height: 15px;
+}
+
+.images p {
+    font-size: 15px;
+    font-weight: 900;
+    color: white;
+    
+}
+
+.number h6 {
+    color: var(--Grey);
+}
+
+
+@media screen and (max-width: 480px) {
+    #preview {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .perfume {
+        width: 100%;
+    }
+
+    .image {
+        background-color: white;
+    }
+}
+    
+
+
+
+
+
+
